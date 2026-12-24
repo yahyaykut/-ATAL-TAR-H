@@ -1,0 +1,16 @@
+{
+  "tur": "bitir",
+  "is": "cc7ee1",
+  "hesap": "3bf0ff5909da",
+  "zaman": "2026-12-24T12:34:45.392861+00:00",
+  "ozet": "KeremHan klasöründeki metin ve kodları MD'ye toplayan bat/ps1 aracı; Windows'ta denenmedi",
+  "dosyalar": [
+    "keremhan-md-araci/KeremHan_MD_Yap.ps1",
+    "keremhan-md-araci/KeremHan_MD_Yap.bat",
+    "keremhan-md-araci/KeremHan_MD_Yap.zip",
+    "keremhan-md-araci/README.md"
+  ],
+  "baglanti": "",
+  "commit": "c0a7eb0ad7df9dd4c7361246d080d379ed1f7fca",
+  "dal": "claude/keremhan-md-araci"
+}

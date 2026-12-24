@@ -1,0 +1,13 @@
+{
+  "tur": "bitir",
+  "is": "b6bf97",
+  "hesap": "1f05fa1fb5cc",
+  "zaman": "2026-12-24T13:22:29.178577+00:00",
+  "ozet": "Kanalda yayınlanmış 6 bölüm; liste ve bağlantılar dosyada",
+  "dosyalar": [
+    "kanal/yayinlananlar.md"
+  ],
+  "baglanti": "",
+  "commit": "d393da1c832fb8791771b048661877047b3ca1c3",
+  "dal": "claude/jolly-keller-kqrhyz"
+}

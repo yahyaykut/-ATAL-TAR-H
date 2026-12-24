@@ -1,0 +1,16 @@
+{
+  "tur": "bitir",
+  "is": "0ca8e8",
+  "hesap": "3bf0ff5909da",
+  "zaman": "2026-12-24T09:13:06.747470+00:00",
+  "ozet": "Betik, kurallar, açılış özeti ve kullanım kılavuzu",
+  "dosyalar": [
+    "ortak/ortak.py",
+    "CLAUDE.md",
+    "README.md",
+    ".claude/settings.json"
+  ],
+  "baglanti": "",
+  "commit": "45daf2206a01b03ae652d438e0dd94565f6af451",
+  "dal": "claude/kind-newton-35dymw"
+}

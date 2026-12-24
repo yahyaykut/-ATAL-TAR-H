@@ -1,0 +1,7 @@
+{
+  "tur": "duzeltme",
+  "is": "0ca8e8",
+  "hesap": "1f05fa1fb5cc",
+  "zaman": "2026-12-24T10:10:45.513600+00:00",
+  "not": "14 test geçti; ek denemeler ayrı depoda yapıldı. 1) yaz(): push 'rejected' (non-fast-forward) olunca kayıt yerelde kalıyor, önerilen 'git push' da reddediliyor, basla yinelenince kendi yerel kaydına BENZER diye takılıyor. Düzelt: fetch + merge --no-edit yapıp push'u yinele; olmazsa mesajda doğru adımı yaz; test ekle. 2) benzer(): 'Osmanlı Devleti'nin kuruluşu' ile '...yıkılışı' ve 'Birinci/İkinci Dünya Savaşı' yanlışlıkla benzer çıkıyor; 'Simit tarihi'/'Simidin tarihi' ve 'Çay tarihi'/'Çayın tarihi' kaçıyor. Düzelt: kesme işaretinden sonraki eki at (nin ortak kelime sayılıyor), eşiği gözden geçir, bu örnekleri teste ekle. 3) ozet: kanca sınırı 60 sn, git sınırı 90 sn; ağ asılırsa kanca özeti hiç yazdırmadan kesilir. Düzelt: ozet içinde ağ sınırını toplam 60 sn altına indir (ör. komut başına 20). 4) Küçük: saat dilimsiz 'zaman' içeren kayıt ozet'i TypeError ile düşürüyor; olaylar() böyle kaydı atlasın. 5) Küçük: onaylanan iş yeniden açılamıyor, denetim beklerken sahibi geri çekemiyor; ya ekle ya README'de sınır olarak yaz."
+}

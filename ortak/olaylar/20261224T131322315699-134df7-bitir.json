@@ -1,0 +1,16 @@
+{
+  "tur": "bitir",
+  "is": "134df7",
+  "hesap": "1f05fa1fb5cc",
+  "zaman": "2026-12-24T13:13:22.315699+00:00",
+  "ozet": "cc7ee1 aracının düzeltilmiş sürümü: şifre gizleme, Masaüstü bulma, 1254 kodlama, OneDrive klasörleri, kılavuz; Windows'ta denenmedi",
+  "dosyalar": [
+    "keremhan-md-araci-v2/KeremHan_MD_Yap.ps1",
+    "keremhan-md-araci-v2/KeremHan_MD_Yap.bat",
+    "keremhan-md-araci-v2/KeremHan_MD_Yap.zip",
+    "keremhan-md-araci-v2/README.md"
+  ],
+  "baglanti": "",
+  "commit": "f67208a61d9d754021ceb25ad9cdeeabbe806029",
+  "dal": "claude/jolly-keller-kqrhyz"
+}

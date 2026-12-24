@@ -1,0 +1,7 @@
+{
+  "tur": "duzeltme",
+  "is": "cc7ee1",
+  "hesap": "1f05fa1fb5cc",
+  "zaman": "2026-12-24T13:11:13.976493+00:00",
+  "not": "PowerShell 7.4/Linux'ta calistirildi, Windows denenmedi. 1) ps1:2 OneDrive/Masaüstü bulunamiyor; GetFolderPath('Desktop') kullan. 2) ps1:13 xoxb-, hf_, password:, postgres://u:parola@ MD'ye siziyor; desenleri ekle. 3) ps1:53 ANSI (cp1254) Türkçe bozuluyor; UTF-8 degilse 1254 ile oku. 4) ps1:35 ReparsePoint, OneDrive klasorlerini atlayabilir; LinkType kullan. 5) README: 30+ ayni tür dosyada adlar yazilmiyor."
+}
